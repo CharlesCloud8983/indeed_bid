@@ -1,0 +1,14 @@
+openpyxl
+python-docx
+lxml
+pyperclip
+beautifulsoup4
+selenium
+webdriver-manager
+validators
+html2docx
+pandas
+furl
+pywin32
+orderedmultidict
+pyautogui
